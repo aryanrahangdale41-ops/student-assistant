@@ -1,0 +1,81 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1020;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+header {
+    padding: 15px 0;
+    border-bottom: 1px solid #26304a;
+}
+
+header h2 {
+    color: #9b8cff;
+    font-size: 23px;
+}
+
+header p {
+    color: #929bb3;
+    margin-top: 5px;
+}
+
+main {
+    padding-top: 65px;
+}
+
+.welcome h1 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #aab3ca;
+}
+
+.suggestions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+button {
+    background: #19233b;
+    color: white;
+    border: 1px solid #34415f;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+.chat-box {
+    display: flex;
+    gap: 8px;
+    position: fixed;
+    bottom: 25px;
+    left: 20px;
+    right: 20px;
+}
+
+.chat-box input {
+    flex: 1;
+    min-width: 0;
+    background: #19233b;
+    border: 1px solid #34415f;
+    border-radius: 12px;
+    padding: 15px;
+    color: white;
+    font-size: 15px;
+}
+
+.chat-box button {
+    background: #7057ff;
+}
